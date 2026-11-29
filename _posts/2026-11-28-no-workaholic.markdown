@@ -45,35 +45,37 @@ programmers](
 https://web.archive.org/web/20261119091935/https://www.thepaper.cn/newsDetail_forward_30035216)
 show a 7.3:1 male-to-female ratio, with roughly 80% of respondents under 35.
 
-I was born and raised in China. Even in our thirties, my friends and I still
-have nightmares about school every few months, such as forgetting to do homework
-and discovering only at the end of an exam that there is another section to
-complete. Our education system may partially explain why Chinese tech workers
-seem especially amenable to this overwork culture. From primary school to
-college, students are assessed via standardized tests whose results profoundly
-impact their future quality of life. Growing up in that system has a few
-consequences. First, one has few chances to reflect deeply on who one is or
-express oneself before adulthood, which could create an identity crisis in later
-life. If one spends childhood working hard towards admission to a good
-university and eventually builds a career in tech, it can feel natural to fill
-that void by basing most of one's self-worth on career achievement. Second,
-standardized tests teach one to treat a single number as the measure of success.
-Work offers ready-made metrics to optimize, sparing us the harder question of
-how to spend our lives. Third, this education path cultivates one's obedience to
-authority by enforcing highly ordered and efficient classes and insisting on
-single interpretations and single answers to open-ended exam questions. Fourth,
-the education system isolates students, leaving them with few possibilities to
-act collectively or build a sense of community. I rarely heard people publicly
-discuss the generational trauma of the school-related nightmares. Such
-compliance with authority, together with an atomized population, removes some
-obstacles a company would face when imposing long working hours.
+I was born and raised in China. Even in our thirties, many of my friends and I
+still have nightmares about school every few months, such as forgetting to do
+homework and discovering only at the end of an exam that there is another
+section to complete. I was surprised to learn that the father of a friend, who
+is at his sixties, still has such nightmares. Our education system may partially
+explain why Chinese tech workers seem especially amenable to this overwork
+culture. From primary school to college, students are assessed via standardized
+tests whose results profoundly impact their future quality of life. Growing up
+in that system has a few consequences. First, one has few chances to reflect
+deeply on who one is or express oneself before adulthood, which could create an
+identity crisis in later life. If one spends childhood working hard towards
+admission to a good university and eventually builds a career in tech, it can
+feel natural to fill that void by basing most of one's self-worth on career
+achievement. Second, standardized tests teach one to treat a single number as
+the measure of success. Work offers ready-made metrics to optimize, sparing us
+the harder question of how to spend our lives. Third, this education path
+cultivates one's obedience to authority by enforcing highly ordered and
+efficient classes and insisting on single interpretations and single answers to
+open-ended exam questions. Fourth, the education system isolates students,
+leaving them with few possibilities to act collectively or build a sense of
+community. I rarely heard people publicly discuss the generational trauma of the
+school-related nightmares. Such compliance with authority, together with an
+atomized population, removes some obstacles a company would face when imposing
+long working hours.
 
 It is a privilege to have the opportunity to choose a career with a reasonable
 workload. I don't think any hard-working individual is to be blamed for this
 overwork culture. However, many are proud of the efficiency and convenience of
 life in China. Much of that convenience depends on countless low-wage workers
 and overworked professionals. I hope people can think about that before taking
-that low-cost convenience for granted.
+the low-cost convenience for granted.
 
 I don't have any proposals for the problems I've discussed. Personally, I
 decided to quit being a workaholic long ago. I no longer define my identity
